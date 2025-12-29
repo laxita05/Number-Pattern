@@ -1,0 +1,21 @@
+# Build artifacts
+*.exe
+*.o
+*.obj
+*.out
+*.dll
+/build/
+/bin/
+/dist/
+
+# IDE files
+.vscode/
+.idea/
+
+# Python caches (if any)
+__pycache__/
+*.pyc
+
+# Misc
+*.log
+.DS_Store
